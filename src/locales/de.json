@@ -805,5 +805,7 @@
   "entities.masters.master-olander": "Olander",
   "entities.masters.master-catherine": "Catherine",
   "calculations.errorDetails": "Fehlerdetails",
-  "calculations.improvementsFailed": "Dein Marschplan ist bereit, aber die Verbesserungsvorschläge konnten nicht abgeschlossen werden. Deine gespeicherten Eingaben bleiben unverändert."
+  "calculations.improvementsFailed": "Dein Marschplan ist bereit, aber die Verbesserungsvorschläge konnten nicht abgeschlossen werden. Deine gespeicherten Eingaben bleiben unverändert.",
+  "results.hostCoverageLimited": "Eingeschränkter Vergleich: {heroes} konnten mit dem eingegebenen Fortschritt nicht bewertet werden. Diese Aufstellung wurde aus vergleichbaren Helden ausgewählt; sie bestimmt nicht dein insgesamt bestes Team.",
+  "results.hostCoverageDetails": "Warum diese Helden nicht bewertet werden konnten"
 }

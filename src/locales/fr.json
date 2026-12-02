@@ -805,5 +805,7 @@
   "entities.masters.master-olander": "Olander",
   "entities.masters.master-catherine": "Catherine",
   "calculations.errorDetails": "Détails de l’erreur",
-  "calculations.improvementsFailed": "Votre plan de marches est prêt, mais les suggestions d’amélioration n’ont pas pu être terminées. Vos données enregistrées sont inchangées."
+  "calculations.improvementsFailed": "Votre plan de marches est prêt, mais les suggestions d’amélioration n’ont pas pu être terminées. Vos données enregistrées sont inchangées.",
+  "results.hostCoverageLimited": "Comparaison limitée : {heroes} n’ont pas pu être classés avec la progression saisie. Cette formation est choisie parmi les héros comparables ; elle ne détermine pas votre meilleure équipe globale.",
+  "results.hostCoverageDetails": "Pourquoi ces héros n’ont pas pu être classés"
 }

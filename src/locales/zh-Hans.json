@@ -805,5 +805,7 @@
   "entities.masters.master-olander": "Olander",
   "entities.masters.master-catherine": "Catherine",
   "calculations.errorDetails": "错误详情",
-  "calculations.improvementsFailed": "行军计划已就绪，但未能完成升级建议。已保存的输入未更改。"
+  "calculations.improvementsFailed": "行军计划已就绪，但未能完成升级建议。已保存的输入未更改。",
+  "results.hostCoverageLimited": "比较范围有限：无法根据已输入的养成情况为{heroes}排名。此阵容选自可比较的英雄，并不代表你的整体最佳队伍。",
+  "results.hostCoverageDetails": "为何无法为这些英雄排名"
 }

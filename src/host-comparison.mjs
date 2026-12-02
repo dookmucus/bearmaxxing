@@ -3,7 +3,7 @@ import {activeGearInventory,activeGearInventoryIssues,activeGearLabel} from './a
 import {gearIssues,gearProgression} from './gear-progression.mjs';
 import {TYPES,bestGear,gearOffense} from './engine.mjs';
 import {heroContributions} from './hero-effects.mjs';
-import {hostBearComparison} from './bear-comparison.mjs';
+import {hostBearComparison,heroBearEffects} from './bear-comparison.mjs';
 import {heroReferenceName,heroAvailableInPlanner} from './hero-identity.mjs';
 import {comparisonProfile} from './inventory-planning.mjs';
 
@@ -55,7 +55,8 @@ export function compareHosts(profile,account){
     if(!known(c.widgetRallyLethality))reasons.push(`Widget rally skill at level ${h.widget??'unset'} is not mapped`);
     if(!known(c.widgetRallyAttack))reasons.push(`Widget hosting Attack at level ${h.widget??'unset'} is not mapped`);
     if(!c.comparisonReady)reasons.push(...c.uncertain);
-    return reasons.length?[{heroId:h.id,name:h.name,reasons}]:[];
+    reasons.push(...heroBearEffects(h).gaps);
+    return reasons.length?[{heroId:h.id,name:h.name,reasons:[...new Set(reasons)]}]:[];
   });
   const gearGaps=activeGearInventory(profile).filter(g=>!gearIssues(g).length&&gearProgression(g)?.uncertain.length).map(g=>({gearId:g.id,name:activeGearLabel(g),reasons:gearProgression(g).uncertain,kind:'reference-gap'}));
   const scope=`Bear-specific scenario comparison at ${TYPES.map(t=>profile.ratios?.[t]??'unset').join('/')}, using entered progression and transferable gear. Known offensive effects enter documented family/timing sensitivity cases; unmapped values remain unknown. The legacy ratio-weighted index is diagnostic only and does not establish Bear damage or select the complete plan.`;

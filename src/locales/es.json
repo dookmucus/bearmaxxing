@@ -805,5 +805,7 @@
   "entities.masters.master-olander": "Olander",
   "entities.masters.master-catherine": "Catherine",
   "calculations.errorDetails": "Detalles del error",
-  "calculations.improvementsFailed": "Tu plan de marchas está listo, pero no se pudieron completar las sugerencias de mejora. Tus datos guardados no han cambiado."
+  "calculations.improvementsFailed": "Tu plan de marchas está listo, pero no se pudieron completar las sugerencias de mejora. Tus datos guardados no han cambiado.",
+  "results.hostCoverageLimited": "Comparación limitada: no se pudo evaluar a {heroes} con la progresión introducida. Esta formación se elige entre los héroes comparables; no determina tu mejor equipo general.",
+  "results.hostCoverageDetails": "Por qué no se pudieron evaluar estos héroes"
 }

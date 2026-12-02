@@ -805,5 +805,7 @@
   "entities.masters.master-olander": "Olander",
   "entities.masters.master-catherine": "Catherine",
   "calculations.errorDetails": "錯誤詳情",
-  "calculations.improvementsFailed": "行軍計畫已就緒，但未能完成升級建議。已儲存的輸入未變更。"
+  "calculations.improvementsFailed": "行軍計畫已就緒，但未能完成升級建議。已儲存的輸入未變更。",
+  "results.hostCoverageLimited": "比較範圍有限：無法根據已輸入的養成情況為{heroes}排名。此陣容選自可比較的英雄，並不代表你的整體最佳隊伍。",
+  "results.hostCoverageDetails": "為何無法為這些英雄排名"
 }

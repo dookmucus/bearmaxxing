@@ -805,5 +805,7 @@
   "entities.masters.master-olander": "Olander",
   "entities.masters.master-catherine": "Catherine",
   "calculations.errorDetails": "Hata ayrıntıları",
-  "calculations.improvementsFailed": "Yürüyüş planınız hazır, ancak yükseltme önerileri tamamlanamadı. Kayıtlı girdileriniz değişmedi."
+  "calculations.improvementsFailed": "Yürüyüş planınız hazır, ancak yükseltme önerileri tamamlanamadı. Kayıtlı girdileriniz değişmedi.",
+  "results.hostCoverageLimited": "Sınırlı karşılaştırma: {heroes}, girilen gelişim düzeyinde sıralanamadı. Bu dizilim karşılaştırılabilen kahramanlardan seçildi; genel olarak en iyi takımınızı belirlemez.",
+  "results.hostCoverageDetails": "Bu kahramanlar neden sıralanamadı"
 }

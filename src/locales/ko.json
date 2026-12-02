@@ -805,5 +805,7 @@
   "entities.masters.master-olander": "Olander",
   "entities.masters.master-catherine": "Catherine",
   "calculations.errorDetails": "오류 세부 정보",
-  "calculations.improvementsFailed": "행군 계획은 준비되었지만 업그레이드 제안을 완료하지 못했습니다. 저장된 입력값은 변경되지 않았습니다."
+  "calculations.improvementsFailed": "행군 계획은 준비되었지만 업그레이드 제안을 완료하지 못했습니다. 저장된 입력값은 변경되지 않았습니다.",
+  "results.hostCoverageLimited": "제한된 비교: 입력한 성장 상태에서 {heroes}의 순위를 매길 수 없습니다. 이 편성은 비교 가능한 영웅 중에서 선택되었으며, 전체 최적 팀을 의미하지 않습니다.",
+  "results.hostCoverageDetails": "이 영웅들의 순위를 매길 수 없는 이유"
 }

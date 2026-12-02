@@ -805,5 +805,7 @@
   "entities.masters.master-olander": "Olander",
   "entities.masters.master-catherine": "Catherine",
   "calculations.errorDetails": "Error details",
-  "calculations.improvementsFailed": "Your march plan is ready, but upgrade suggestions could not finish. Your saved inputs are unchanged."
+  "calculations.improvementsFailed": "Your march plan is ready, but upgrade suggestions could not finish. Your saved inputs are unchanged.",
+  "results.hostCoverageLimited": "Limited comparison: {heroes} could not be ranked at the entered progression. This lineup is selected from comparable heroes; it does not establish your best overall team.",
+  "results.hostCoverageDetails": "Why these heroes could not be ranked"
 }
