@@ -1,5 +1,5 @@
 {
-  "version": "2026-10-04",
+  "version": "2026-12-01",
   "heroes": [
     {
       "name": "Amane",
@@ -138,7 +138,7 @@
           "chance": 0.25
         }
       ],
-      "widget": "Immortal\u2019s Flask",
+      "widget": "Immortal’s Flask",
       "note": "200% total damage means 100% extra. Widget stat requires entry.",
       "source": "https://kingshotdata.com/heroes/long-fei/",
       "hostReady": true,
@@ -167,7 +167,7 @@
           "chance": 0.5
         }
       ],
-      "widget": "Fate\u2019s Writ",
+      "widget": "Fate’s Writ",
       "note": "Independent proc approximation; duplicate-proc behavior is disputed.",
       "source": "https://kingshotdata.com/heroes/petra/",
       "hostReady": true,
@@ -280,42 +280,18 @@
     {
       "name": "Wee & Woo",
       "troop": "archer",
-      "effects": [
-        {
-          "skill": 1,
-          "kind": "attackMultiplier",
-          "max": 15,
-          "scope": "all"
-        },
-        {
-          "skill": 1,
-          "kind": "lethalityMultiplier",
-          "max": 10,
-          "scope": "all"
-        },
-        {
-          "skill": 2,
-          "kind": "damageMultiplier",
-          "max": 25,
-          "scope": "all"
-        },
-        {
-          "skill": 3,
-          "kind": "chance",
-          "max": 50,
-          "scope": "all",
-          "chance": 0.5
-        }
-      ],
-      "widget": "Exclusive widget",
-      "note": "Class-target wording and extra-strike interactions require calibration.",
-      "source": "https://kingshotdata.com/heroes/generation-7-heroes/",
+      "effects": [],
+      "widget": "Mortar",
+      "note": "Split Attack/Lethality offers; Bear operation-family and proc overlap are comparison assumptions.",
+      "source": "https://kingshotdata.com/heroes/wee-woo/",
+      "reviewedSkillSource": "https://kingshotwiki.com/heroes/weewoo/",
       "hostReady": true,
       "skillNames": [
-        "Expedition 1",
-        "Expedition 2",
-        "Expedition 3"
-      ]
+        "Artillerymen",
+        "Chain Shelling",
+        "Boom Boom"
+      ],
+      "checked": "2026-12-01"
     },
     {
       "name": "Diego",
@@ -414,7 +390,7 @@
         }
       ],
       "widget": null,
-      "note": "Trash Talk gives 5\u201325% Squad Attack; exact host stacking and selection unverified. Health skill omitted.",
+      "note": "Trash Talk gives 5–25% Squad Attack; exact host stacking and selection unverified. Health skill omitted.",
       "source": "https://kingshotdata.com/heroes/gordon/",
       "hostReady": false,
       "skillNames": [
@@ -591,6 +567,38 @@
       "hostReady": false,
       "reviewedSkillSource": "https://kingshotwiki.com/heroes/kingshot_wiki_hero_name_50030_kingshot_end/",
       "source": "https://kingshotwiki.com/heroes/kingshot_wiki_hero_name_50030_kingshot_end/"
+    },
+    {
+      "name": "Charles",
+      "troop": "infantry",
+      "effects": [],
+      "widget": "Justice Fist",
+      "note": "Defensive skills and Defender Health widget do not add Bear offense.",
+      "source": "https://kingshotdata.com/heroes/charles/",
+      "reviewedSkillSource": "https://kingshotwiki.com/heroes/kingshot_wiki_hero_name_50032_kingshot_end/",
+      "hostReady": true,
+      "skillNames": [
+        "Intimidation",
+        "Iron Bodies",
+        "Great Justice"
+      ],
+      "checked": "2026-12-01"
+    },
+    {
+      "name": "Ava",
+      "troop": "cavalry",
+      "effects": [],
+      "widget": "Chameleos",
+      "note": "Defense reduction conversion and two-turn debuff timing remain unresolved; no complete Bear ranking.",
+      "source": "https://kingshotdata.com/heroes/ava/",
+      "reviewedSkillSource": "https://kingshotwiki.com/heroes/kingshot_wiki_hero_name_50015_kingshot_end/",
+      "hostReady": true,
+      "skillNames": [
+        "Dissolution",
+        "Chiaroscuro",
+        "Light and Cold"
+      ],
+      "checked": "2026-12-01"
     }
   ],
   "pets": [

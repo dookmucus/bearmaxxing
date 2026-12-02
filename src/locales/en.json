@@ -800,5 +800,6 @@
   "welcome.sources.suffix": ". BearMaxxing is an unofficial community calculator.",
   "welcome.contact": "Found an incorrect value or recommendation? Please inform",
   "welcome.dismiss": "Don’t show this again",
-  "welcome.close": "Close"
+  "welcome.close": "Close",
+  "hero.tooltips.page.enemy.defense.reduction": "enemy Defense reduction"
 }

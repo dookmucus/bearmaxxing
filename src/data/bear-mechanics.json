@@ -1,5 +1,5 @@
 {
-  "version": "2026-10-06",
+  "version": "2026-12-01",
   "sources": {
     "official": {
       "url": "https://centurygames.helpshift.com/hc/en/140-kingshot/faq/9125-combat-faq-1783436100/",
@@ -638,6 +638,110 @@
         "evidence": "Primary magnitude/operation; Bear stacking is an explicit comparison assumption",
         "hostFamilyAssumption": true,
         "kind": "steady"
+      }
+    ],
+    "Charles": [],
+    "Wee & Woo": [
+      {
+        "skill": 1,
+        "stat": "sharedAttack",
+        "scope": "all",
+        "family": "102",
+        "kind": "steady",
+        "source": "https://kingshotwiki.com/heroes/weewoo/",
+        "evidence": "Publisher skill magnitudes; Bear operation families are an explicit community transfer assumption.",
+        "hostFamilyAssumption": true,
+        "unresolved": [
+          "Artillerymen operation families and duplicate stacking are community transfer assumptions, not independently reproduced."
+        ]
+      },
+      {
+        "skill": 1,
+        "stat": "sharedLethality",
+        "scope": "all",
+        "family": "101",
+        "kind": "steady",
+        "source": "https://kingshotwiki.com/heroes/weewoo/",
+        "evidence": "Publisher skill magnitudes; Bear operation families are an explicit community transfer assumption.",
+        "hostFamilyAssumption": true,
+        "unresolved": [
+          "Artillerymen operation families and duplicate stacking are community transfer assumptions, not independently reproduced."
+        ]
+      },
+      {
+        "skill": 2,
+        "stat": "damageDealt",
+        "scope": "all",
+        "family": "wee-woo-infantry-target",
+        "kind": "steady",
+        "source": "https://kingshotwiki.com/heroes/weewoo/",
+        "evidence": "Publisher skill magnitudes; Bear operation families are an explicit community transfer assumption.",
+        "hostFamilyAssumption": true,
+        "familyUnresolved": true,
+        "unresolved": [
+          "Infantry-target skill application to Bear and operation-family stacking"
+        ]
+      },
+      {
+        "skill": 3,
+        "stat": "extraDamage",
+        "scope": "all",
+        "family": "wee-woo-extra-damage",
+        "kind": "chance",
+        "source": "https://kingshotwiki.com/heroes/weewoo/",
+        "evidence": "Publisher skill magnitudes; Bear operation families are an explicit community transfer assumption.",
+        "hostFamilyAssumption": true,
+        "probabilityByLevel": [
+          0,
+          0.1,
+          0.2,
+          0.3,
+          0.4,
+          0.5
+        ],
+        "reviewProc": true,
+        "familyUnresolved": true,
+        "unresolved": [
+          "Extra-damage packet eligibility and correlation with other procs"
+        ]
+      }
+    ],
+    "Ava": [
+      {
+        "skill": 1,
+        "stat": "enemyDefenseReduction",
+        "scope": "all",
+        "family": "ava-defense-reduction",
+        "kind": "unresolved-operation",
+        "source": "https://kingshotwiki.com/heroes/kingshot_wiki_hero_name_50015_kingshot_end/",
+        "evidence": "Publisher skill magnitudes; Bear operation families are an explicit community transfer assumption.",
+        "hostFamilyAssumption": true,
+        "unresolved": [
+          "Bear Defense reduction conversion and stacking"
+        ]
+      },
+      {
+        "skill": 2,
+        "stat": "damageTaken",
+        "scope": "all",
+        "family": "ava-damage-taken",
+        "kind": "unresolved-operation",
+        "source": "https://kingshotwiki.com/heroes/kingshot_wiki_hero_name_50015_kingshot_end/",
+        "evidence": "Publisher skill magnitudes; Bear operation families are an explicit community transfer assumption.",
+        "hostFamilyAssumption": true,
+        "unresolved": [
+          "Two-turn debuff onset, expiry and overlap"
+        ]
+      },
+      {
+        "skill": 3,
+        "stat": "sharedLethality",
+        "scope": "all",
+        "family": "101",
+        "kind": "steady",
+        "source": "https://kingshotwiki.com/heroes/kingshot_wiki_hero_name_50015_kingshot_end/",
+        "evidence": "Publisher skill magnitudes; Bear operation families are an explicit community transfer assumption.",
+        "hostFamilyAssumption": true
       }
     ]
   },

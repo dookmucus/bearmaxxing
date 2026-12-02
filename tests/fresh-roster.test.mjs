@@ -59,7 +59,7 @@ test('hidden unreleased heroes stay saved but never appear in selectors or simul
  assert.ok([...assignment.host,...assignment.joins.flatMap(r=>r.heroes)].filter(Boolean).every(h=>!hidden.has(h.name)));
 });
 
-test('Gen 7 can be added and edited but cannot lead, fill, or substitute in joining groups',()=>{
+test('released Gen 7 heroes participate in joining groups without changing saved ownership or duplicating roles',()=>{
  const gen7=new Set(['Charles','Ava','Wee & Woo']);
  let p=roster(['Zoe','Petra','Yang','Chenko','Amane','Vivian','Alcar','Gordon','Diana']);
  for(const name of gen7){
@@ -67,26 +67,22 @@ test('Gen 7 can be added and edited but cannot lead, fill, or substitute in join
   p=setProfileHeroPresence(p,option.id,true);
  }
  const saved=p.heroes.filter(h=>gen7.has(h.name));
- assert.equal(saved.length,3);assert.ok(saved.every(roleEligible));
- assert.ok(saved.every(h=>!joiningEligible(h)&&joiningRole(h).rejection));
+ assert.equal(saved.length,3);assert.ok(saved.every(roleEligible));assert.ok(saved.every(joiningEligible));
  assert.equal(includedHostCandidates(p).flat().filter(h=>gen7.has(h.name)).length,3);
- const renamed=saved.map(h=>({...h,name:`Saved ${h.name}`}));
- assert.ok(renamed.every(h=>!joiningEligible(h)&&joiningRole(h).rejection));
- const host=p.heroes.slice(0,3),leaders=p.heroes.slice(3,6).map(joiningRole);
- const assertNoGen7=assignment=>{
-  assert.ok(assignment.joins.flatMap(row=>row.heroes).filter(Boolean).every(h=>!gen7.has(h.name)));
-  assert.ok(assignment.joins.flatMap(row=>row.equivalent.flat()).every(name=>!gen7.has(name)));
-  for(let index=0;index<assignment.joins.length;index++)for(const slot of [1,2])assert.ok(availableFillers(p,assignment,index,slot).every(h=>!gen7.has(h.name)));
- };
- assertNoGen7(assembleJoiningSquads(p,host,leaders,true));
- assertNoGen7(assignMarchHeroes(p,host));
- const plans=supportedJoiningPlans(p,host).plans;assert.ok(plans.length);
- for(const plan of plans)assertNoGen7(plan.assignment);
- const optimized=optimizeMarchPlan(p,accountEffects(p));assert.ok(optimized.selected);
- for(const plan of optimized.comparisons)assertNoGen7(plan.assignment);
- assert.equal(assembleJoiningSquads(p,host,[{hero:saved[0],id:saved[0].id,effects:[]}],true),null);
+ assert.ok(saved.map(h=>({...h,name:`Saved ${h.name}`})).every(joiningEligible));
+ const wee=saved.find(h=>h.name==='Wee & Woo'),ava=saved.find(h=>h.name==='Ava');
+ assert.equal(joiningRole(wee).rejection,null);
+ assert.match(joiningRole(saved.find(h=>h.name==='Charles')).rejection,/Lethality reduction/);
+ assert.match(joiningRole(ava).rejection,/Defense reduction/);
+ const host=p.heroes.slice(0,3),leaders=[joiningRole(wee),...p.heroes.slice(3,5).map(joiningRole)];
+ const assignment=assembleJoiningSquads(p,host,leaders,true);assert.ok(assignment);
+ assert.ok(assignment.joins.some(row=>row.heroes[0].id===wee.id));
+ const ids=identities(assignment);assert.equal(new Set(ids).size,ids.length);
+ assert.ok(assignment.joins.flatMap(row=>row.heroes).some(h=>h?.id===ava.id));
+ const fillers=availableFillers(p,assignment,0,1);assert.ok(fillers.every(h=>!host.some(x=>x.id===h.id)));
  const migrated=migrateProfile(p);
  for(const h of saved){const restored=migrated.heroes.find(x=>x.id===h.id);assert.equal(restored.owned,true);assert.equal(restored.marchAvailable,true);assert.deepEqual(restored.skillLevels,h.skillLevels);}
+ const removed=setProfileHeroPresence(p,wee.id,false);assert.equal(joiningEligible(removed.heroes.find(h=>h.id===wee.id)),false);
 });
 
 test('saved roster ownership, exclusions, entered progression and explicit skills survive migration and reload',()=>{

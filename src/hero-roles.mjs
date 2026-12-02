@@ -48,11 +48,11 @@ export function joiningRole(hero){
   const value=e.values?.[effective.level]??stages[e.max]?.[effective.level];
   if(value==null){unresolvedEffects.push({name,stat:e.stat??e.kind,level:effective.level,reason:`The app has no verified ${e.stat??e.kind} value at this skill level.`});return [];}
   const stat=({group101:'lethality',group102:'attack',sharedAttack:'attack',sharedLethality:'lethality',damageTaken:'damageTaken',attackMultiplier:'attackMultiplier',lethalityMultiplier:'lethalityMultiplier',damageDealt:'damageDealt',extraDamage:'extraDamage',extraStrike:'extraStrike',damageOverTime:'damageOverTime'})[e.stat??e.kind];
-  if(!stat)return [];
+  if(!stat){unresolvedEffects.push({name,stat:e.stat??e.kind,value,level:effective.level,reason:e.unresolved??'Bear offensive integration is not mapped.'});return [];}
   const mechanics=e.unresolvedMechanics??(['attackMultiplier','lethalityMultiplier'].includes(stat)?['joining applicability and multiplier stacking']:status?.status==='unresolved_mechanics'?status.mechanics:[]);
   return [{name,stat,value,scope:e.scope??'all',mechanics,source:specific?.source??ref.source,conditional:e.chance!=null||e.chanceByLevel!=null||e.everyTurns!=null||e.everyAttacks!=null||e.kind==='chance'||e.kind==='extra'}];
  });
- const role={...base,effects,unresolvedEffects,coverageComplete:unresolvedEffects.length===0&&effects.length>0&&effects.every(e=>!e.mechanics.length),rejection:effects.length?null:`The app has no verified joining value for ${name} at skill level ${effective.level}.`};
+ const role={...base,effects,unresolvedEffects,coverageComplete:unresolvedEffects.length===0&&effects.length>0&&effects.every(e=>!e.mechanics.length),rejection:effects.length?null:unresolvedEffects.length?`${name}: ${unresolvedEffects.map(e=>e.reason).join(' ')}`:`The app has no verified joining value for ${name} at skill level ${effective.level}.`};
  role.bear=joiningBearComparison(role);
  return role;
 }

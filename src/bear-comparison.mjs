@@ -45,7 +45,7 @@ export function heroBearEffects(hero,role='hosting'){
   if(role==='joining'&&record.skill!==1)continue;
   const level=effectiveSkillLevel(hero,record.skill).level;
   if(level===0)continue;
-  const rule=mechanics.heroes[name]?.find(r=>r.skill===record.skill&&(!r.scope||!record.scope||r.scope===record.scope));
+  const rule=mechanics.heroes[name]?.find(r=>r.skill===record.skill&&(!r.stat||r.stat===record.stat)&&(!r.scope||!record.scope||r.scope===record.scope));
   const value=record.values?.[level]??stages[record.max]?.[level];
   if(rule?.kind==='bear-excluded'){effects.push({...rule,name:record.name??heroSkillName(hero,record.skill),level,value,excluded:true});continue;}
   if(level==null||value==null){gaps.push(`${name}: ${record.name??heroSkillName(hero,record.skill)} progression is unmapped`);continue;}

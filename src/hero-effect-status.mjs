@@ -19,8 +19,8 @@ export function heroEffectStatuses(hero,coverage,{data,ref,specific,hasWidget}){
   if(effective.unlock.max===null){push(id,name,'missing_mapping',{...base,stat:'skill unlock limit',progression:'stars',comparison:effect?'prevents':'excluded'});continue;}
   if(effective.unlock.max===0){push(id,name,'locked',{...base,requirement:SKILL_UNLOCKS[canonical]?.[slot]?.unlockAt??null,comparison:'excluded'});continue;}
   if(effective.level===0){push(id,name,'not_upgraded',{...base,comparison:'excluded'});continue;}
-  const modeled=coverage.modeledEffects.find(e=>e.name===name);
-  if(modeled){push(id,name,'modeled',{...base,stat:modeled.stat,value:modeled.value});continue;}
+  const modeled=coverage.modeledEffects.filter(e=>e.name===name);
+  if(modeled.length){push(id,name,'modeled',{...base,stat:modeled[0].stat,value:modeled[0].value,...(modeled.length>1?{components:modeled.map(e=>({stat:e.stat,value:e.value}))}:{})});continue;}
   const unresolved=coverage.unresolvedOffensive.find(e=>e.name===name);
   if(unresolved?.value!=null){push(id,name,'unresolved_mechanics',{...base,stat:effect?.stat??effect?.kind,value:unresolved.value,mechanics:effect?.unresolvedMechanics??['proc or interaction contribution to Bear damage'],comparison:'excluded'});continue;}
   push(id,name,'missing_mapping',{...base,stat:'skill effect',comparison:'excluded'});

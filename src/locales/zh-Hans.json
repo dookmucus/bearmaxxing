@@ -800,5 +800,6 @@
   "welcome.sources.suffix": "。BearMaxxing 是一款非官方社区计算器。",
   "welcome.contact": "发现了错误的数值或推荐？请告知",
   "welcome.dismiss": "不再显示",
-  "welcome.close": "关闭"
+  "welcome.close": "关闭",
+  "hero.tooltips.page.enemy.defense.reduction": "敌方防御降低"
 }

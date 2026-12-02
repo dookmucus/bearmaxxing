@@ -77,7 +77,7 @@
     "Positional Batter"
   ],
   "Howard": [
-    "Defenders\u2019 Edge",
+    "Defenders’ Edge",
     "Weaken"
   ],
   "Gordon": [
@@ -110,7 +110,7 @@
   ],
   "Olive": [
     "Green Thumb",
-    "Forager\u2019s Luck"
+    "Forager’s Luck"
   ],
   "Hilde": [
     "Noble Path",
@@ -151,5 +151,20 @@
     "Arcane Pact",
     "Terror - Deathblow",
     "Terror - Annihilation"
+  ],
+  "Charles": [
+    "Intimidation",
+    "Iron Bodies",
+    "Great Justice"
+  ],
+  "Ava": [
+    "Dissolution",
+    "Chiaroscuro",
+    "Light and Cold"
+  ],
+  "Wee & Woo": [
+    "Artillerymen",
+    "Chain Shelling",
+    "Boom Boom"
   ]
 }

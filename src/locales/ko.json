@@ -800,5 +800,6 @@
   "welcome.sources.suffix": ". BearMaxxing은 비공식 커뮤니티 계산기입니다.",
   "welcome.contact": "잘못된 값이나 추천을 발견하셨나요? 다음 사용자에게 알려 주세요:",
   "welcome.dismiss": "다시 표시하지 않기",
-  "welcome.close": "닫기"
+  "welcome.close": "닫기",
+  "hero.tooltips.page.enemy.defense.reduction": "적 방어력 감소"
 }

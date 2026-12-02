@@ -27,6 +27,7 @@ export function heroPlanGuidance(hero,results){
 }
 function effectCopy(h,s){
  if(['irrelevant','not_equipped','not_upgraded'].includes(s.status))return '';
+ if(s.components?.length)return s.components.map(component=>effectCopy(h,{...s,...component,components:null})).join(' ');
  if(s.status==='locked'){
   const r=s.requirement,target=r?.widgetLevel!=null?tr("player.guidance.effectCopy.widget.level", {widgetLevel: r.widgetLevel}):r?.starStep!=null?starStageLabel(r.starStep):r?.skillLevel!=null?tr("player.guidance.effectCopy.skill.level", {skillLevel: r.skillLevel}):null;
   return target?tr("player.guidance.effectCopy.unlocks.at", {hero: s.slot?heroSkillDisplayName(h,s.slot,s.name):s.name, target: target}):'';
@@ -36,8 +37,9 @@ function effectCopy(h,s){
   const effect=offensive.heroes[heroReferenceName(h)]?.effects.find(e=>e.skill===s.slot);
   if(['replacementHitTotalDamage','extraAttackTotalDamage'].includes(s.stat))return tr(s.stat==='replacementHitTotalDamage'?'player.guidance.replacementHit':'player.guidance.extraAttack',{skill:heroSkillDisplayName(h,s.slot,s.name),chance:formatNumber(100*effect.chance),total:formatNumber(s.value),troop:tr(`troops.${h.troop}`)})+(s.assumed?` ${tr('player.guidance.effectCopy.skill.level.assumed.from.stars')}`:'');
   if(s.stat==='skillDamage')return ''; // Packet eligibility is unresolved; retain the provisional relevance indicator.
-  const conditional=effect?.chance!=null?tr("player.guidance.effectCopy.chance", {percentage: fmt(effect.chance*100)}):effect?.everyTurns?tr("player.guidance.effectCopy.every.turns", {everyTurns: effect.everyTurns}):effect?.everyAttacks?tr("player.guidance.effectCopy.every.attacks", {everyAttacks: effect.everyAttacks}):'';
-  return tr("player.guidance.effectCopy.message", {hero: s.slot?heroSkillDisplayName(h,s.slot,s.name):s.name, percentage: fmt(s.value), bonus: statLabel(s.stat,h), conditional: conditional, level: s.assumed?tr("player.guidance.effectCopy.skill.level.assumed.from.stars"):''});
+  const chance=effect?.chanceByLevel?.[s.level]??effect?.chance;
+  const conditional=chance!=null?tr("player.guidance.effectCopy.chance", {percentage: fmt(chance*100)}):effect?.everyTurns?tr("player.guidance.effectCopy.every.turns", {everyTurns: effect.everyTurns}):effect?.everyAttacks?tr("player.guidance.effectCopy.every.attacks", {everyAttacks: effect.everyAttacks}):'';
+  return tr("player.guidance.effectCopy.message", {hero: s.slot?heroSkillDisplayName(h,s.slot,s.name):s.name, percentage: fmt(s.value), bonus: s.stat==='enemyDefenseReduction'?tr('hero.tooltips.page.enemy.defense.reduction'):statLabel(s.stat,h), conditional: conditional, level: s.assumed?tr("player.guidance.effectCopy.skill.level.assumed.from.stars"):''});
  }
  return '';
 }

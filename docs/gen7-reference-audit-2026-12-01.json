@@ -1,0 +1,61 @@
+{
+  "checked": "2026-12-01",
+  "scope": "Released Gen 7 heroes in BearMaxxing; targeted reference refresh, not an audit of every game system.",
+  "sources": [
+    {
+      "url": "https://kingshotwiki.com/heroes/kingshot_wiki_hero_name_50032_kingshot_end/",
+      "hero": "Charles",
+      "status": "Publisher wiki",
+      "supports": ["650.52% maximum Expedition Attack", "160.50% maximum ordinary widget Lethality", "three defensive Expedition skills", "Defender Health widget"]
+    },
+    {
+      "url": "https://kingshotwiki.com/heroes/kingshot_wiki_hero_name_50015_kingshot_end/",
+      "hero": "Ava",
+      "status": "Publisher wiki",
+      "supports": ["650.52% maximum Expedition Attack", "160.50% maximum ordinary widget Lethality", "Defense reduction 5/10/15/20/25%", "damage-taken debuff 10/20/30/40/50% for two turns every four", "shared Lethality 5/10/15/20/25%", "hosting widget Lethality 5/7.5/10/12.5/15%"]
+    },
+    {
+      "url": "https://kingshotwiki.com/heroes/weewoo/",
+      "hero": "Wee & Woo",
+      "status": "Publisher wiki",
+      "supports": ["650.52% maximum Expedition Attack", "160.50% maximum ordinary widget Lethality", "Artillerymen Attack 3/6/9/12/15% and Lethality 2/4/6/8/10%", "Chain Shelling Infantry 5/10/15/20/25% and Archer 6/12/18/24/30%", "Boom Boom 10/20/30/40/50% chance of 50% extra damage", "Defender Attack widget"]
+    },
+    {
+      "urls": ["https://kingshotdata.com/heroes/charles/", "https://kingshotdata.com/heroes/ava/", "https://kingshotdata.com/heroes/wee-woo/"],
+      "status": "Community progression tables; maximums cross-checked with publisher wiki",
+      "supports": ["explicit 31-row star Attack tables", "explicit widget levels 1 through 10; ordinary Lethality 16.05% through 160.50%"],
+      "limitations": ["Not independently checked in the game", "No interpolation or generation-based scaling is used"]
+    },
+    {
+      "url": "https://www.kingshotcommand.com/hero-widgets/ava",
+      "status": "Community widget checkpoint transcription",
+      "supports": ["Color Storm unlock at widget level 2; subsequent checkpoints at 4, 6, 8 and 10"],
+      "crossCheck": "https://kingshotoptimizer.com/heroes/ava/"
+    },
+    {
+      "urls": ["https://kingshotoptimizer.com/heroes/ava/", "https://kingshotoptimizer.com/heroes/wee-and-woo/"],
+      "status": "Firsthand author analysis, community; not independently reproduced",
+      "supports": ["reported Bear relevance of Ava's delayed debuff", "reported split operation-family relevance of Wee & Woo's first skill"],
+      "limitations": ["Does not establish exact Ava damage conversion, counter onset/expiry, duplicate behavior, or complete proc correlation"]
+    }
+  ],
+  "licenseReview": {
+    "publisher": "Century Games retains game content rights; linked publisher legal terms do not establish an open-data license.",
+    "community": "No explicit redistribution license verified for the progression tables. Numerical reference facts and short identifiers are attributed; no new artwork, guide prose, source code, or scraper was copied.",
+    "status": "No new license grant claimed; wider reuse and new assets require a separate rights review."
+  },
+  "modelTreatment": {
+    "ownership": "Catalogue availability never confirms ownership or changes saved development or exclusions.",
+    "joining": "Generation-based exclusion removed; skill coverage decides offensive leader eligibility. Charles, Ava and Wee & Woo can fill compatible joining slots. Gen 8 remains hidden.",
+    "weeWoo": "First-skill Attack and Lethality use distinct 102/101 families under the existing community transfer assumption. Chain Shelling uses the Infantry target as an explicit Bear applicability assumption. Boom Boom uses level-dependent probability with a fixed 50% extra-damage magnitude. Proc stacking receives the existing independent/additive sensitivity cases.",
+    "ava": "Known magnitudes and hosting widget checkpoints recorded. Defense reduction conversion/stacking and two-turn debuff timing remain unresolved operations; no complete host objective or offensive joining recommendation is fabricated.",
+    "widgets": "Ordinary widget Lethality is class-local. Ava's rally skill is hosting-only. Charles and Wee & Woo Defender skills are excluded from Bear offense."
+  },
+  "remainingVerification": [
+    "Compare Gen 7 progression checkpoints against in-game values",
+    "Confirm per-skill lower-star unlock caps",
+    "Reproduce Artillerymen operation families, duplicate stacking and Infantry-target Bear applicability",
+    "Verify Ava Defense reduction conversion and Chiaroscuro onset, expiry and overlap",
+    "Calibrate proc packet eligibility and correlation before absolute damage claims"
+  ]
+}

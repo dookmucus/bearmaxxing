@@ -1,5 +1,5 @@
 {
-  "version": "2026-10-05",
+  "version": "2026-12-01",
   "heroes": {
     "Long Fei": {
       "effects": [
@@ -1579,6 +1579,218 @@
       },
       "source": "https://kingshotwiki.com/heroes/kingshot_wiki_hero_name_50007_kingshot_end/",
       "reviewedOn": "2026-10-06"
+    },
+    "Charles": {
+      "source": "https://kingshotwiki.com/heroes/kingshot_wiki_hero_name_50032_kingshot_end/",
+      "checked": "2026-12-01",
+      "effects": [],
+      "irrelevant": [
+        "Intimidation: enemy Lethality reduction",
+        "Iron Bodies: friendly damage reduction",
+        "Great Justice: friendly Health"
+      ],
+      "irrelevantDetails": [
+        {
+          "name": "Intimidation",
+          "appliesTo": "enemy Lethality reduction"
+        },
+        {
+          "name": "Iron Bodies",
+          "appliesTo": "friendly damage reduction"
+        },
+        {
+          "name": "Great Justice",
+          "appliesTo": "friendly Health"
+        }
+      ],
+      "widget": {
+        "kind": "irrelevant",
+        "name": "Shock and Awe",
+        "appliesTo": "Defender Squad Health"
+      }
+    },
+    "Ava": {
+      "source": "https://kingshotwiki.com/heroes/kingshot_wiki_hero_name_50015_kingshot_end/",
+      "checked": "2026-12-01",
+      "effects": [
+        {
+          "skill": 1,
+          "name": "Dissolution",
+          "stat": "enemyDefenseReduction",
+          "values": [
+            0,
+            5,
+            10,
+            15,
+            20,
+            25
+          ],
+          "scope": "all",
+          "unresolved": "Bear Defense reduction conversion and stacking have not been verified.",
+          "unresolvedMechanics": [
+            "Bear Defense reduction conversion and stacking have not been verified."
+          ]
+        },
+        {
+          "skill": 2,
+          "name": "Chiaroscuro",
+          "stat": "damageTaken",
+          "values": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50
+          ],
+          "scope": "all",
+          "unresolved": "Two-turn debuff onset, expiry and overlap with other damage-taken effects are unverified.",
+          "unresolvedMechanics": [
+            "Two-turn debuff onset, expiry and overlap with other damage-taken effects are unverified."
+          ],
+          "everyTurns": 4,
+          "durationTurns": 2
+        },
+        {
+          "skill": 3,
+          "name": "Light and Cold",
+          "stat": "sharedLethality",
+          "values": [
+            0,
+            5,
+            10,
+            15,
+            20,
+            25
+          ],
+          "scope": "all"
+        }
+      ],
+      "irrelevant": [],
+      "widget": {
+        "kind": "sharedLethality",
+        "name": "Color Storm",
+        "bonusUnlock": {
+          "widgetLevel": 2
+        },
+        "hostingValuesByWidgetLevel": [
+          0,
+          0,
+          5,
+          5,
+          7.5,
+          7.5,
+          10,
+          10,
+          12.5,
+          12.5,
+          15
+        ],
+        "progressionSource": "https://www.kingshotcommand.com/hero-widgets/ava",
+        "checked": "2026-12-01"
+      }
+    },
+    "Wee & Woo": {
+      "source": "https://kingshotwiki.com/heroes/weewoo/",
+      "checked": "2026-12-01",
+      "effects": [
+        {
+          "skill": 1,
+          "name": "Artillerymen",
+          "stat": "sharedAttack",
+          "values": [
+            0,
+            3,
+            6,
+            9,
+            12,
+            15
+          ],
+          "scope": "all",
+          "unresolvedMechanics": [
+            "Bear operation families and duplicate stacking are community transfer assumptions."
+          ]
+        },
+        {
+          "skill": 1,
+          "name": "Artillerymen",
+          "stat": "sharedLethality",
+          "values": [
+            0,
+            2,
+            4,
+            6,
+            8,
+            10
+          ],
+          "scope": "all",
+          "unresolvedMechanics": [
+            "Bear operation families and duplicate stacking are community transfer assumptions."
+          ]
+        },
+        {
+          "skill": 2,
+          "name": "Chain Shelling",
+          "stat": "damageDealt",
+          "values": [
+            0,
+            5,
+            10,
+            15,
+            20,
+            25
+          ],
+          "scope": "all",
+          "unresolved": "Infantry-target Bear applicability and operation-family stacking remain comparison assumptions.",
+          "unresolvedMechanics": [
+            "Infantry-target Bear applicability and operation-family stacking remain comparison assumptions."
+          ],
+          "target": "infantry",
+          "otherTarget": {
+            "troop": "archer",
+            "values": [
+              0,
+              6,
+              12,
+              18,
+              24,
+              30
+            ]
+          }
+        },
+        {
+          "skill": 3,
+          "name": "Boom Boom",
+          "stat": "extraDamage",
+          "values": [
+            0,
+            50,
+            50,
+            50,
+            50,
+            50
+          ],
+          "scope": "all",
+          "unresolved": "Extra-damage packet eligibility and correlation with other procs are unverified.",
+          "unresolvedMechanics": [
+            "Extra-damage packet eligibility and correlation with other procs are unverified."
+          ],
+          "chanceByLevel": [
+            0,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5
+          ]
+        }
+      ],
+      "irrelevant": [],
+      "widget": {
+        "kind": "irrelevant",
+        "name": "Landmines",
+        "appliesTo": "Defender Squad Attack"
+      }
     }
   },
   "irrelevantSkillDetails": {

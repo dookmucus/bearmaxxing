@@ -800,5 +800,6 @@
   "welcome.sources.suffix": ". BearMaxxing resmî olmayan bir topluluk hesaplayıcısıdır.",
   "welcome.contact": "Yanlış bir değer veya öneri mi buldunuz? Lütfen şu kişiye bildirin:",
   "welcome.dismiss": "Bir daha gösterme",
-  "welcome.close": "Kapat"
+  "welcome.close": "Kapat",
+  "hero.tooltips.page.enemy.defense.reduction": "düşman Savunması azaltma"
 }

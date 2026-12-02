@@ -800,5 +800,6 @@
   "welcome.sources.suffix": ". BearMaxxing ist ein inoffizieller Community-Rechner.",
   "welcome.contact": "Einen falschen Wert oder eine falsche Empfehlung gefunden? Bitte informiere",
   "welcome.dismiss": "Nicht mehr anzeigen",
-  "welcome.close": "Schließen"
+  "welcome.close": "Schließen",
+  "hero.tooltips.page.enemy.defense.reduction": "Verringerung der gegnerischen Verteidigung"
 }
