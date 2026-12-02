@@ -801,5 +801,9 @@
   "welcome.contact": "Einen falschen Wert oder eine falsche Empfehlung gefunden? Bitte informiere",
   "welcome.dismiss": "Nicht mehr anzeigen",
   "welcome.close": "Schließen",
-  "hero.tooltips.page.enemy.defense.reduction": "Verringerung der gegnerischen Verteidigung"
+  "hero.tooltips.page.enemy.defense.reduction": "Verringerung der gegnerischen Verteidigung",
+  "entities.masters.master-olander": "Olander",
+  "entities.masters.master-catherine": "Catherine",
+  "calculations.errorDetails": "Fehlerdetails",
+  "calculations.improvementsFailed": "Dein Marschplan ist bereit, aber die Verbesserungsvorschläge konnten nicht abgeschlossen werden. Deine gespeicherten Eingaben bleiben unverändert."
 }

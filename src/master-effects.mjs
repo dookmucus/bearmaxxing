@@ -3,6 +3,8 @@ import progression from './data/master-progression.json' with {type:'json'};
 export const MASTER_SKILLS = {
   Isnor: {affinity:'Squad Lethality',requiresSquadInput:true,skills:[]},
   Aena: {affinity:'Squad Attack',requiresSquadInput:true,skills:[]},
+  Olander: {affinity:'Squad Lethality',requiresSquadInput:true,skills:[]},
+  Catherine: {affinity:'Squad Attack',requiresSquadInput:true,skills:[]},
   Valora: {talent:'Hunter Instinct',affinity:'Squad Attack',skills:[
     ['Dance of the Hunt','rally'],['Leader By Example',null],['Weapon Obsession',null],['Savage Advantage','deployment']]},
   Cassia: {talent:'Horn of Valor',affinity:'Squad Lethality',skills:[

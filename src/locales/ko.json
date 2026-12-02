@@ -801,5 +801,9 @@
   "welcome.contact": "잘못된 값이나 추천을 발견하셨나요? 다음 사용자에게 알려 주세요:",
   "welcome.dismiss": "다시 표시하지 않기",
   "welcome.close": "닫기",
-  "hero.tooltips.page.enemy.defense.reduction": "적 방어력 감소"
+  "hero.tooltips.page.enemy.defense.reduction": "적 방어력 감소",
+  "entities.masters.master-olander": "Olander",
+  "entities.masters.master-catherine": "Catherine",
+  "calculations.errorDetails": "오류 세부 정보",
+  "calculations.improvementsFailed": "행군 계획은 준비되었지만 업그레이드 제안을 완료하지 못했습니다. 저장된 입력값은 변경되지 않았습니다."
 }

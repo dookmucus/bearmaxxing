@@ -13,20 +13,23 @@ export function useCalculations(profile){
   return {results,improvements:actionableImprovements(profile,results,accountEffects),status:'ready'};
  },[profile]);
  useEffect(()=>{
-  let worker,active=true;
+  let worker,plan=null,active=true;
   const timer=setTimeout(()=>{
-   const fail=()=>{worker?.terminate();if(active)setState({profile,results:emptyResults,improvements:[],status:'error'});};
+   const fail=error=>{
+    worker?.terminate();
+    if(active)setState({profile,results:plan??emptyResults,improvements:[],status:plan?'improvements-error':'error',errorMessage:error?.message??'Calculation failed'});
+   };
    try{
     worker=new CalculationWorker();
     worker.onerror=fail;
     worker.onmessage=({data})=>{
      if(!active||data.id!==attempt)return;
-     if(data.kind==='plan')setState({profile,results:data.results,improvements:[],status:'improvements'});
+     if(data.kind==='plan'){plan=data.results;setState({profile,results:plan,improvements:[],status:'improvements'});}
      if(data.kind==='ready'){setState(previous=>({...previous,profile,improvements:data.improvements,status:'ready'}));worker.terminate();}
-     if(data.kind==='error')fail();
+     if(data.kind==='error')fail(new Error(data.message));
     };
     worker.postMessage({profile,id:attempt,kind:'calculate'});
-   }catch{fail();}
+   }catch(error){fail(error);}
   },180);
   return ()=>{active=false;clearTimeout(timer);worker?.terminate();};
  },[profile,attempt]);

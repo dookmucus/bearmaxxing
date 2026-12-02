@@ -801,5 +801,9 @@
   "welcome.contact": "Yanlış bir değer veya öneri mi buldunuz? Lütfen şu kişiye bildirin:",
   "welcome.dismiss": "Bir daha gösterme",
   "welcome.close": "Kapat",
-  "hero.tooltips.page.enemy.defense.reduction": "düşman Savunması azaltma"
+  "hero.tooltips.page.enemy.defense.reduction": "düşman Savunması azaltma",
+  "entities.masters.master-olander": "Olander",
+  "entities.masters.master-catherine": "Catherine",
+  "calculations.errorDetails": "Hata ayrıntıları",
+  "calculations.improvementsFailed": "Yürüyüş planınız hazır, ancak yükseltme önerileri tamamlanamadı. Kayıtlı girdileriniz değişmedi."
 }

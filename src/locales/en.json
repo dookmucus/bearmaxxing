@@ -801,5 +801,9 @@
   "welcome.contact": "Found an incorrect value or recommendation? Please inform",
   "welcome.dismiss": "Don’t show this again",
   "welcome.close": "Close",
-  "hero.tooltips.page.enemy.defense.reduction": "enemy Defense reduction"
+  "hero.tooltips.page.enemy.defense.reduction": "enemy Defense reduction",
+  "entities.masters.master-olander": "Olander",
+  "entities.masters.master-catherine": "Catherine",
+  "calculations.errorDetails": "Error details",
+  "calculations.improvementsFailed": "Your march plan is ready, but upgrade suggestions could not finish. Your saved inputs are unchanged."
 }

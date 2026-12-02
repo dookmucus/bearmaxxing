@@ -801,5 +801,9 @@
   "welcome.contact": "¿Has encontrado un valor o una recomendación incorrectos? Informa a",
   "welcome.dismiss": "No volver a mostrar",
   "welcome.close": "Cerrar",
-  "hero.tooltips.page.enemy.defense.reduction": "reducción de Defensa enemiga"
+  "hero.tooltips.page.enemy.defense.reduction": "reducción de Defensa enemiga",
+  "entities.masters.master-olander": "Olander",
+  "entities.masters.master-catherine": "Catherine",
+  "calculations.errorDetails": "Detalles del error",
+  "calculations.improvementsFailed": "Tu plan de marchas está listo, pero no se pudieron completar las sugerencias de mejora. Tus datos guardados no han cambiado."
 }

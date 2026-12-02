@@ -801,5 +801,9 @@
   "welcome.contact": "發現了錯誤的數值或推薦？請告知",
   "welcome.dismiss": "不再顯示",
   "welcome.close": "關閉",
-  "hero.tooltips.page.enemy.defense.reduction": "敵方防禦降低"
+  "hero.tooltips.page.enemy.defense.reduction": "敵方防禦降低",
+  "entities.masters.master-olander": "Olander",
+  "entities.masters.master-catherine": "Catherine",
+  "calculations.errorDetails": "錯誤詳情",
+  "calculations.improvementsFailed": "行軍計畫已就緒，但未能完成升級建議。已儲存的輸入未變更。"
 }

@@ -6,7 +6,7 @@ import {masterAffinityDefinition,masterAffinityInfo,masterEffects,masterSquadBon
 import {accountEffects,calculate} from '../src/calculator.mjs';
 import {evaluateHostTrio} from '../src/host-comparison.mjs';
 
-const mappings={Valora:'attack',Roman:'attack',Wilson:'attack',Aena:'attack',Cassia:'lethality',Guinevere:'lethality',Isnor:'lethality'};
+const mappings={Valora:'attack',Roman:'attack',Wilson:'attack',Aena:'attack',Cassia:'lethality',Guinevere:'lethality',Isnor:'lethality',Olander:'lethality',Catherine:'attack'};
 test('every entered affinity percentage maps explicitly to its sourced stat, independent of magnitude',()=>{
  for(const [name,stat] of Object.entries(mappings)){
   const p=emptyProfile(),m=p.masters.find(m=>m.name===name);

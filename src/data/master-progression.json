@@ -7,7 +7,9 @@
     "Wilson": "https://kingshotdata.com/masters/wilson/",
     "Guinevere": "https://kingshotdata.com/masters/guinevere/",
     "Isnor": "https://kingshotoptimizer.com/masters/isnor/",
-    "Aena": "https://kingshotoptimizer.com/masters/aena/"
+    "Aena": "https://kingshotoptimizer.com/masters/aena/",
+    "Olander": "https://kingshotoptimizer.com/masters/olander/",
+    "Catherine": "https://kingshotoptimizer.com/masters/catherine/"
   },
   "affinityAudit": {
     "checkedAt": "2026-10-05",
@@ -445,6 +447,26 @@
       "sourceSection": "Affinity",
       "verification": "community reference; entered in-game percentage determines magnitude",
       "checkedAt": "2026-10-05"
+    },
+    "Olander": {
+      "stat": "lethality",
+      "effect": "Squad Lethality",
+      "label": "Squad Lethality (%)",
+      "source": "https://kingshotoptimizer.com/masters/olander/",
+      "sourceName": "Kingshot Optimizer",
+      "sourceSection": "Affinity and relationship squad stats",
+      "verification": "community references cross-checked; entered in-game percentage determines magnitude; no level interpolation",
+      "checkedAt": "2026-12-01"
+    },
+    "Catherine": {
+      "stat": "attack",
+      "effect": "Squad Attack",
+      "label": "Squad ATK (%)",
+      "source": "https://kingshotoptimizer.com/masters/catherine/",
+      "sourceName": "Kingshot Optimizer",
+      "sourceSection": "Affinity and relationship squad stats",
+      "verification": "community references cross-checked; entered in-game percentage determines magnitude; no level interpolation",
+      "checkedAt": "2026-12-01"
     }
   },
   "skillAudit": {

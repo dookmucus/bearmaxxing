@@ -33,7 +33,8 @@ test('reload preserves entered progression, active gear, exact refinements and u
  const data=new Map(),storage={getItem:k=>data.get(k)??null,setItem:(k,v)=>data.set(k,v)};
  assert.equal(persistAppState(storage,p,{step:4,completed:true}),true);const a=restoreAppState(storage);
  assert.equal(a.profile.heroes.find(h=>h.name==='Yang').starStep,22);assert.equal(a.profile.gear.find(g=>g.id==='set-archer-helmet').enhancement,107);
- assert.deepEqual(a.profile.stats,p.stats);assert.deepEqual(a.profile.masters.map(m=>m.squadBonus),p.masters.map(m=>m.squadBonus));assert.deepEqual(a.profile.pets.map(p=>p.refinement),p.pets.map(p=>p.refinement));
+ assert.deepEqual(a.profile.stats,p.stats);assert.deepEqual(a.profile.masters.filter(m=>p.masters.some(saved=>saved.id===m.id)).map(m=>m.squadBonus),p.masters.map(m=>m.squadBonus));assert.deepEqual(a.profile.pets.map(p=>p.refinement),p.pets.map(p=>p.refinement));
+ assert.ok(a.profile.masters.filter(m=>!p.masters.some(saved=>saved.id===m.id)).every(m=>m.squadBonus===0));
  persistAppState(storage,a.profile,a.setup);assert.deepEqual(restoreAppState(storage).profile,a.profile);
 });
 test('joining cards avoid a second visible uncertainty indicator',()=>{

@@ -87,7 +87,9 @@ export function selectCurrentPlan(options){
  const scored=pool.filter(o=>Number.isFinite(hostScore(o)));
  let finalists;
  if(scored.length){
-  const best=Math.max(...scored.map(hostScore));
+  // Larger released rosters can produce hundreds of thousands of legal
+  // assignments. Scan the scores without exceeding browser argument limits.
+  const best=scored.reduce((maximum,option)=>Math.max(maximum,hostScore(option)),-Infinity);
   finalists=scored.filter(o=>Math.abs(hostScore(o)-best)<=Math.max(1,Math.abs(best))*1e-12);
  }else{
   // Missing tier/proc magnitudes cannot be replaced by T6 or a class index.

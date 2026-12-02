@@ -67,13 +67,13 @@ test('recommendations use entered percentages and react to changes without addin
  master(p,'Isnor').squadBonus='14.40';
  assert.equal(calculate(p,'hosting').shared.lethality,14.4);
 });
-test('all eight Masters have progression controls; Isnor and Aena have editable squad percentages and empty skills',async t=>{
+test('all ten Masters have progression controls; Isnor and Aena have editable squad percentages and empty skills',async t=>{
  const vite=await createServer({server:{middlewareMode:true,hmr:false,ws:false},appType:'custom'});t.after(()=>vite.close());
  const {App}=await vite.ssrLoadModule('/src/main.jsx');
  const p=isolated();Object.assign(master(p,'Isnor'),{affinityLevel:25,squadBonus:'4.58'});Object.assign(master(p,'Aena'),{affinityLevel:26,squadBonus:'4.65'});
  const render=()=>renderToStaticMarkup(React.createElement(App,{initialProfile:p,initialTab:'Masters'}));
  let html=render();
- assert.equal((html.match(/class="master-compact-row"/g)??[]).length,8);
+ assert.equal((html.match(/class="master-compact-row"/g)??[]).length,10);
  for(const m of p.masters)assert.ok(html.includes(`aria-label="${m.name} Level"`),`${m.name} needs its Level control`);
  for(const [name,value] of [['Isnor','4.58'],['Aena','4.65']]){
   const row=html.match(new RegExp(`<article class="master-compact-row" aria-label="${name}">([\\s\\S]*?)</article>`))[1];

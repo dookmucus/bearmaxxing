@@ -801,5 +801,9 @@
   "welcome.contact": "Vous avez trouvé une valeur ou une recommandation incorrecte ? Veuillez en informer",
   "welcome.dismiss": "Ne plus afficher",
   "welcome.close": "Fermer",
-  "hero.tooltips.page.enemy.defense.reduction": "réduction de Défense ennemie"
+  "hero.tooltips.page.enemy.defense.reduction": "réduction de Défense ennemie",
+  "entities.masters.master-olander": "Olander",
+  "entities.masters.master-catherine": "Catherine",
+  "calculations.errorDetails": "Détails de l’erreur",
+  "calculations.improvementsFailed": "Votre plan de marches est prêt, mais les suggestions d’amélioration n’ont pas pu être terminées. Vos données enregistrées sont inchangées."
 }

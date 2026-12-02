@@ -1,0 +1,25 @@
+{
+  "checkedAt": "2026-12-01",
+  "scope": "Newest Masters Olander and Catherine; retain existing Isnor and Aena behavior.",
+  "masters": {
+    "Olander": {
+      "sources": ["https://kingshotoptimizer.com/masters/olander/", "https://kingshot.net/database/masters/olander"],
+      "evidence": "Community transcription of in-game affinity/relationship and skill text; publisher wiki page unavailable during this audit.",
+      "affinityStat": "lethality",
+      "input": "Use entered in-game squad percentage; do not infer from Level or grant a maximum.",
+      "excluded": ["Health", "Kingdom of Power-only talent Battlefield Insight", "Kingdom of Power-only numbered skills and rewards"],
+      "research": "Saved progress retained; offensive research formulas remain unmapped."
+    },
+    "Catherine": {
+      "sources": ["https://kingshotoptimizer.com/masters/catherine/", "https://kingshot.net/database/masters/catherine"],
+      "evidence": "Community transcription of in-game affinity/relationship and skill text; publisher wiki page unavailable during this audit.",
+      "affinityStat": "attack",
+      "input": "Use entered in-game squad percentage; do not infer from Level or grant a maximum.",
+      "excluded": ["Defense", "Conquest rewards", "Mystic Trial rewards", "Pet Adventure rewards", "Terror rally rewards", "Realm Journey rewards"],
+      "research": "Saved progress retained; offensive research formulas remain unmapped."
+    }
+  },
+  "license": "No explicit redistribution license verified. Attributed stat mappings and short identifiers only; no new art, source code, guides or full numerical datasets copied.",
+  "inGameVerified": false,
+  "boundaries": ["These squad percentages replace their affinity equivalents once", "Other events' combat buffs are not Bear buffs", "Do not add these component bonuses to an effective report total", "Existing skill, research, ID and decimal input provenance remains intact"]
+}

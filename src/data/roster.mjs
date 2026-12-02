@@ -15,7 +15,7 @@ import {normalizeHeroProgression} from '../hero-progression-inputs.mjs';
 export {HERO_ROSTER};
 export const GEAR_SLOTS = ['helmet','gloves','armor','boots'];
 export const PET_NAMES = ['Gray Wolf','Lynx','Bison','Cheetah','Moose','Lion','Grizzly Bear','Giant Rhino','Mighty Bison','Great Moose','Alpha Black Panther','Regal White Lion','Ironclad War Elephant','Ironclad War Bear'];
-export const MASTER_NAMES = ['Valora','Cassia','Pan','Roman','Wilson','Guinevere','Isnor','Aena'];
+export const MASTER_NAMES = ['Valora','Cassia','Pan','Roman','Wilson','Guinevere','Isnor','Aena','Olander','Catherine'];
 export const heroKey = name => String(name ?? '').trim().toLocaleLowerCase();
 export function defaultHeroes() { return HERO_ROSTER.map(([name,troop]) => applySkillDefaults({id:`roster-${heroKey(name).replace(/[^a-z0-9]+/g,'-')}`,canonicalHeroId:`roster-${heroKey(name).replace(/[^a-z0-9]+/g,'-')}`,name,troop,owned:false,included:false,marchAvailable:true,level:80,stars:5,starStep:31,starStepSource:'assumed full 5 stars',skillLevels:{},skillLevelSource:{},widget:0,attack:null,lethality:null,advancedAttack:null,advancedLethality:null,provenance:{owned:'assumed',level:'assumed',stars:'assumed',widget:'assumed'}})); }
 export function defaultGear() { return ['infantry','cavalry','archer'].flatMap(troop => GEAR_SLOTS.map(slot => ({id:`set-${troop}-${slot}`,name:`${troop[0].toUpperCase()+troop.slice(1)} ${slot}`,troop,slot,quality:'gold',enhancement:0,forge:0,imbuementConfirmed:{},imbuementAttack:null,lethality:null,provenance:{quality:'assumed',enhancement:'assumed',forge:'assumed'}}))); }
